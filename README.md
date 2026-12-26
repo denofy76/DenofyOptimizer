@@ -1,18 +1,31 @@
 # DenofyOptimizer
 
-**DenofyOptimizer** — это готовый пак для оптимизации операционной системы Windows 11. Сборка включает в себя набор твиков и скриптов, которые помогают повысить производительность ПК, ускорить загрузку системы и улучшить отклик в играх.
+DenofyOptimizer — набор инструментов, сборок и материалов для настройки Windows и производительности ПК.
 
-## Ссылки
-- **Сайт проекта:** [https://denofy76.github.io/DenofyOptimizer/](https://denofy76.github.io/DenofyOptimizer/)
+## Сайт
 
-## Состав пакета
-- **DenofyOptimizer** — основная сборка с твиками и скриптами (1.44 ГБ)
-- **Проверка ПК** — инструмент для диагностики системы (1.85 ГБ)
+https://denofy76.github.io/DenofyOptimizer/
 
-## Установка
-1. Скачайте архив по ссылке выше.
-2. Распакуйте содержимое в любую папку.
-3. Пользуйтесь
+## Разделы
 
----
-**Автор:** [denofy76](https://github.com/denofy76)
+- [Главная](https://denofy76.github.io/DenofyOptimizer/)
+- [Загрузки](https://denofy76.github.io/DenofyOptimizer/downloads.html)
+- [Программа](https://denofy76.github.io/DenofyOptimizer/software.html)
+- [Тестирование](https://denofy76.github.io/DenofyOptimizer/testing.html)
+- [Документация](https://denofy76.github.io/DenofyOptimizer/docs.html)
+- [Расширения браузера](https://denofy76.github.io/DenofyOptimizer/extensions.html)
+- [Об авторе](https://denofy76.github.io/DenofyOptimizer/about.html)
+
+## Файлы
+
+- **DenofyOptimizer 2.3** — архив с твиками и скриптами для Windows 11, 1,92 ГБ.
+- **Проверка ПК** — инструмент диагностики системы, 1,85 ГБ.
+- **D336PvP** — сборка Minecraft Fabric 1.21.11, 218 МБ.
+
+## Важная информация
+
+Перед применением системных изменений ознакомьтесь с документацией и сохраните важные данные. В сборке 2.3 не предусмотрен автоматический откат применённых изменений. При необходимости точку восстановления Windows следует создать вручную до запуска твиков.
+
+## Автор
+
+[denofy76](https://github.com/denofy76)
