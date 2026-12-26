@@ -6,12 +6,12 @@ const enlargedImage=dialog.querySelector(".image-viewer-image");
 const closeButton=dialog.querySelector(".image-viewer-close");
 if(!enlargedImage || !closeButton) return;
 
-document.querySelectorAll(".gallery-trigger").forEach(trigger=>{
-  trigger.addEventListener("click",()=>{
-    const source=trigger.querySelector("img");
+document.querySelectorAll("[data-viewer-src]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const source=button.getAttribute("data-viewer-src");
     if(!source) return;
-    enlargedImage.src=source.currentSrc || source.src;
-    enlargedImage.alt=source.alt || "";
+    enlargedImage.src=source;
+    enlargedImage.alt=button.getAttribute("data-viewer-alt")||"";
     dialog.showModal();
   });
 });
