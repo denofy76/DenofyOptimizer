@@ -102,3 +102,14 @@ body.lightbox-open{overflow:hidden}
 .lightbox-close:hover{border-color:var(--green);color:var(--green)}
 @media(max-width:850px){.about-hero{grid-template-columns:1fr;padding-top:44px;gap:30px}.about-profile{min-height:250px}.about-links-section .social-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.page-hero{padding:43px 0 20px}.section{padding:48px 0}.hero-grid{padding:52px 0 42px}.about-hero{padding-top:40px}.about-profile{min-height:235px}.about-links-section{padding-top:22px}.about-links-section .social-grid{grid-template-columns:1fr}.lightbox{padding:48px 12px}.lightbox-image{max-width:96vw;max-height:82vh}.lightbox-close{top:12px;right:12px}}
+
+
+/* Requested spacing and testing image viewer */
+body[data-page="downloads"] .page-hero + .section,
+body[data-page="extensions"] .page-hero + .section{padding-top:14px}
+.image-viewer{position:fixed;width:min(94vw,1500px);max-width:94vw;max-height:90vh;margin:auto;padding:44px 8px 8px;border:0;border-radius:14px;background:transparent;color:var(--text);overflow:visible}
+.image-viewer::backdrop{background:rgba(4,8,6,.68);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px)}
+.image-viewer-image{display:block;width:auto;height:auto;max-width:100%;max-height:82vh;object-fit:contain;border:1px solid rgba(220,245,226,.2);border-radius:14px;box-shadow:0 28px 100px rgba(0,0,0,.58)}
+.image-viewer-close{position:absolute;top:0;right:0;width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(220,245,226,.24);border-radius:50%;background:rgba(15,24,18,.9);color:var(--text);font-size:27px;line-height:1;cursor:pointer}
+.image-viewer-close:hover{border-color:var(--green);color:var(--green)}
+@media(max-width:560px){.image-viewer{width:96vw;max-width:96vw;padding:44px 0 0}.image-viewer-image{max-width:96vw;max-height:80vh}}
