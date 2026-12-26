@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-const logo=document.querySelector(".brand img");
+const logo=document.querySelector('.brand img[src="logo3.ico"]');
 if(!logo) return;
 
 const dialog=document.createElement("dialog");
@@ -10,7 +10,7 @@ dialog.innerHTML=`
   <div class="snake-shell">
     <div class="snake-heading">
       <div class="snake-brand">
-        <img src="logo.png" alt="">
+        <img src="logo3.ico" alt="">
         <div><small>Секретная мини-игра</small><h2>Змейка</h2></div>
       </div>
       <button class="snake-close" type="button" aria-label="Закрыть игру">
@@ -174,15 +174,24 @@ document.addEventListener("keydown",event=>{
   if(map[key]){event.preventDefault();setDirection(map[key]);return}
   if(event.code==="Space"){event.preventDefault();togglePause()}
 });
+const logoLink=logo.closest("a");
 let taps=0,resetTapTimer=null;
+const singleTapDelay=550;
 logo.addEventListener("click",event=>{
   event.preventDefault();
+  event.stopPropagation();
   taps++;
   if(resetTapTimer!==null) clearTimeout(resetTapTimer);
-  resetTapTimer=setTimeout(()=>{taps=0;resetTapTimer=null},2200);
   if(taps>=5){
-    taps=0;clearTimeout(resetTapTimer);resetTapTimer=null;
+    taps=0;
+    resetTapTimer=null;
     openGame();
+    return;
   }
+  resetTapTimer=setTimeout(()=>{
+    taps=0;
+    resetTapTimer=null;
+    if(logoLink && logoLink.href) window.location.assign(logoLink.href);
+  },singleTapDelay);
 });
 })();
