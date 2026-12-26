@@ -85,49 +85,4 @@ toggle.setAttribute("aria-expanded",String(open));
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false")}));
 }
 
-const galleryButtons=document.querySelectorAll(".gallery-trigger");
-if(galleryButtons.length){
-  const lightbox=document.createElement("div");
-  lightbox.className="lightbox";
-  lightbox.hidden=true;
-  lightbox.setAttribute("role","dialog");
-  lightbox.setAttribute("aria-modal","true");
-  lightbox.setAttribute("aria-label","Просмотр изображения");
-  const closeButton=document.createElement("button");
-  closeButton.type="button";
-  closeButton.className="lightbox-close";
-  closeButton.setAttribute("aria-label","Закрыть просмотр");
-  closeButton.textContent="×";
-  const enlargedImage=document.createElement("img");
-  enlargedImage.className="lightbox-image";
-  enlargedImage.alt="";
-  lightbox.append(closeButton,enlargedImage);
-  document.body.append(lightbox);
-  let previousTrigger=null;
-  function closeLightbox(){
-    lightbox.hidden=true;
-    document.body.classList.remove("lightbox-open");
-    enlargedImage.removeAttribute("src");
-    if(previousTrigger) previousTrigger.focus();
-  }
-  galleryButtons.forEach(button=>{
-    button.addEventListener("click",()=>{
-      const image=button.querySelector("img");
-      if(!image) return;
-      previousTrigger=button;
-      enlargedImage.src=image.currentSrc||image.src;
-      enlargedImage.alt=image.alt;
-      lightbox.hidden=false;
-      document.body.classList.add("lightbox-open");
-      closeButton.focus();
-    });
-  });
-  closeButton.addEventListener("click",closeLightbox);
-  lightbox.addEventListener("click",event=>{
-    if(event.target===lightbox) closeLightbox();
-  });
-  document.addEventListener("keydown",event=>{
-    if(!lightbox.hidden&&event.key==="Escape") closeLightbox();
-  });
-}
 })();
