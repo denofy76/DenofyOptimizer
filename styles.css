@@ -113,3 +113,11 @@ body[data-page="extensions"] .page-hero + .section{padding-top:14px}
 .image-viewer-close{position:absolute;top:0;right:0;width:40px;height:40px;display:grid;place-items:center;border:1px solid rgba(220,245,226,.24);border-radius:50%;background:rgba(15,24,18,.9);color:var(--text);font-size:27px;line-height:1;cursor:pointer}
 .image-viewer-close:hover{border-color:var(--green);color:var(--green)}
 @media(max-width:560px){.image-viewer{width:96vw;max-width:96vw;padding:44px 0 0}.image-viewer-image{max-width:96vw;max-height:80vh}}
+
+
+/* Desktop spacing: bring page content closer to its page heading */
+@media (min-width: 851px){
+  .page-hero + .section{padding-top:12px}
+}
+.image-viewer-close{padding:0;font-size:0}
+.image-viewer-close svg{display:block;width:18px;height:18px;flex:none}
