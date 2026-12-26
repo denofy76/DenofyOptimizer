@@ -121,3 +121,17 @@ body[data-page="extensions"] .page-hero + .section{padding-top:14px}
 }
 .image-viewer-close{padding:0;font-size:0}
 .image-viewer-close svg{display:block;width:18px;height:18px;flex:none}
+
+
+/* Tight desktop join between the heading and first content section */
+@media (min-width: 851px){
+  body[data-page="downloads"] .page-hero,
+  body[data-page="testing"] .page-hero,
+  body[data-page="docs"] .page-hero,
+  body[data-page="extensions"] .page-hero{padding-bottom:8px !important}
+
+  body[data-page="downloads"] .page-hero + .section,
+  body[data-page="testing"] .page-hero + .section,
+  body[data-page="docs"] .page-hero + .section,
+  body[data-page="extensions"] .page-hero + .section{padding-top:8px !important}
+}
