@@ -158,9 +158,10 @@ body.lightbox-open{overflow:hidden}
   .about-profile{min-height:250px}
   .about-links-section{padding-top:22px}
   .about-links-section .social-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .about-links-section .social:last-child:nth-child(7){grid-column:auto}
-  .extensions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .download-grid>.card:last-child:nth-child(odd),
   .extensions-grid>.card:last-child:nth-child(odd){grid-column:1/-1;width:min(100%,520px);justify-self:center}
+  .about-links-section .social:last-child:nth-child(7){grid-column:1/-1;width:min(calc(50% - 6px),520px);justify-self:center}
+  .extensions-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:560px){
   .download-grid,.extensions-grid{grid-template-columns:minmax(0,1fr)}
