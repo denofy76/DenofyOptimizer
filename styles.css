@@ -172,3 +172,77 @@ body.lightbox-open{overflow:hidden}
   .image-viewer{width:96vw;max-width:96vw;padding:44px 0 0}
   .image-viewer-image{max-width:96vw;max-height:80vh}
 }
+
+
+/* Motion, navigation transitions and comparison */
+:root{--ease-out:cubic-bezier(.2,.75,.25,1);--motion-fast:180ms;--motion-medium:320ms}
+.nav a{position:relative;transition:color var(--motion-fast) var(--ease-out),background var(--motion-fast) var(--ease-out)}
+.nav a:after{content:"";position:absolute;left:10px;right:10px;bottom:4px;height:1px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform 240ms var(--ease-out)}
+.nav a:hover:after,.nav a[aria-current=page]:after{transform:scaleX(1)}
+.btn{transition:transform var(--motion-fast) var(--ease-out),background var(--motion-fast) var(--ease-out),border-color var(--motion-fast) var(--ease-out),box-shadow var(--motion-fast) var(--ease-out)}
+.btn:active{transform:translateY(0) scale(.985)}
+.card{transition:transform 260ms var(--ease-out),border-color 260ms var(--ease-out),background 260ms var(--ease-out),box-shadow 260ms var(--ease-out)}
+a.card:hover{transform:translateY(-4px);background:rgba(103,214,140,.035);box-shadow:0 16px 38px rgba(0,0,0,.18)}
+.card .icon-box{transition:transform 260ms var(--ease-out),background 260ms var(--ease-out),border-color 260ms var(--ease-out)}
+a.card:hover .icon-box{transform:translateY(-2px) rotate(-4deg);background:rgba(103,214,140,.15);border-color:var(--green)}
+.lang,.menu-toggle,.social,.resource,.gallery-trigger img{transition:color 180ms var(--ease-out),background 180ms var(--ease-out),border-color 180ms var(--ease-out),transform 220ms var(--ease-out)}
+.about-profile .profile-orbit{animation:profile-orbit 28s linear infinite}
+@keyframes profile-orbit{to{transform:rotate(360deg)}}
+
+.motion-ready [data-reveal="pending"]{opacity:0;transform:translate3d(0,16px,0);transition:opacity 620ms var(--ease-out) var(--reveal-delay,0ms),transform 620ms var(--ease-out) var(--reveal-delay,0ms)}
+.motion-ready [data-reveal="shown"]{opacity:1;transform:translate3d(0,0,0)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .social:hover{transform:translateY(-2px)}
+  .resource:hover{transform:translateX(2px)}
+  .gallery-trigger:hover img{transform:translateY(-3px) scale(1.005)}
+}
+
+@supports (animation-timeline:scroll()){
+  html:after{content:"";position:fixed;z-index:3000;top:0;left:0;width:100%;height:2px;pointer-events:none;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#43bd75,#a1edb8);animation:scroll-progress linear both;animation-timeline:scroll(root block)}
+  @keyframes scroll-progress{to{transform:scaleX(1)}}
+}
+
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:page-out 160ms ease both}
+::view-transition-new(root){animation:page-in 300ms cubic-bezier(.2,.75,.25,1) both}
+@keyframes page-out{to{opacity:.72}}
+@keyframes page-in{from{opacity:.82;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+
+.compare-panel{max-width:1060px;margin:0 auto}
+.compare-slider{--compare-position:50%;position:relative;isolation:isolate;width:100%;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line2);border-radius:16px;background:#070b08;box-shadow:0 20px 56px rgba(0,0,0,.24);touch-action:pan-y}
+.compare-layer{position:absolute;inset:0;overflow:hidden}
+.compare-layer img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.compare-after{z-index:2;clip-path:inset(0 calc(100% - var(--compare-position)) 0 0)}
+.compare-label{position:absolute;z-index:4;top:14px;padding:7px 11px;border:1px solid rgba(220,245,226,.2);border-radius:8px;background:rgba(7,13,9,.78);backdrop-filter:blur(8px);color:#edf5ef;font-size:11px;font-weight:800;pointer-events:none}
+.compare-label.before{left:14px}.compare-label.after{right:14px}
+.compare-divider{position:absolute;z-index:5;top:0;bottom:0;left:var(--compare-position);width:2px;background:#a1edb8;transform:translateX(-1px);pointer-events:none;box-shadow:0 0 16px rgba(103,214,140,.25)}
+.compare-divider:after{content:"↔";position:absolute;top:50%;left:50%;display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(220,245,226,.38);border-radius:50%;background:#102018;color:#a1edb8;font-size:18px;font-weight:700;transform:translate(-50%,-50%);box-shadow:0 5px 22px rgba(0,0,0,.32)}
+.compare-range{position:absolute;z-index:6;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.compare-range::-webkit-slider-runnable-track{height:100%;background:transparent}
+.compare-range::-webkit-slider-thumb{appearance:none;width:42px;height:100%;background:transparent}
+.compare-range::-moz-range-track{height:100%;background:transparent}
+.compare-range::-moz-range-thumb{width:42px;height:100%;border:0;border-radius:0;background:transparent}
+.compare-range:focus-visible{opacity:.025;outline:3px solid var(--green);outline-offset:-4px}
+.compare-actions{display:flex;justify-content:space-between;gap:12px;margin-top:12px}
+.compare-actions button{min-height:40px}
+.image-viewer[open]{animation:viewer-in 220ms var(--ease-out) both}
+.image-viewer::backdrop{animation:backdrop-in 200ms ease both}
+@keyframes viewer-in{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes backdrop-in{from{background:rgba(4,8,6,0)}to{background:rgba(4,8,6,.68)}}
+
+@media(max-width:560px){
+  .compare-slider{aspect-ratio:4/3;border-radius:12px}
+  .compare-label{top:9px;padding:6px 8px;font-size:9px}
+  .compare-label.before{left:9px}.compare-label.after{right:9px}
+  .compare-divider:after{width:36px;height:36px;font-size:15px}
+  .compare-actions{gap:8px}
+  .compare-actions .btn{flex:1;padding-inline:8px;font-size:10px}
+  .about-profile .profile-orbit{animation-duration:36s}
+}
+@media(prefers-reduced-motion:reduce){
+  html:after{display:none!important}
+  .motion-ready [data-reveal="pending"],.motion-ready [data-reveal="shown"]{opacity:1!important;transform:none!important;transition:none!important}
+  .about-profile .profile-orbit{animation:none!important}
+  ::view-transition-old(root),::view-transition-new(root){animation:none!important}
+  .image-viewer[open],.image-viewer::backdrop{animation:none!important}
+}
