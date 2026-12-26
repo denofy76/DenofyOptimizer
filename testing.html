@@ -1,11 +1,12 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="view-transition" content="same-origin">
 <meta name="theme-color" content="#0b100e"><meta name="description" content="Материалы сравнения до и после настройки и принципы тестирования производительности ПК.">
 <meta property="og:type" content="website"><meta property="og:title" content="Тестирование | DenofyOptimizer">
 <meta property="og:description" content="Материалы сравнения до и после настройки и принципы тестирования производительности ПК.">
 <link rel="canonical" href="https://denofy76.github.io/DenofyOptimizer/testing.html">
-<link rel="icon" href="logo3.ico" type="image/x-icon"><link rel="stylesheet" href="styles.css?v=20261227-layout1">
+<link rel="icon" href="logo3.ico" type="image/x-icon"><link rel="stylesheet" href="styles.css?v=20261227-effects1">
 <title>Тестирование | DenofyOptimizer</title><link rel="stylesheet" href="snake.css?v=1"></head><body data-page="testing">
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="header"><div class="wrap header-inner">
@@ -23,9 +24,19 @@
 </div></div></header>
 <main id="main">
 <section class="wrap page-hero"><div class="eyebrow">Проверка результата</div><h1>Тестирование</h1><p>Производительность зависит от конфигурации ПК, версии Windows, драйверов и условий теста. Для объективного сравнения нужны одинаковые условия и повторяемая методика.</p></section>
-<section class="section"><div class="wrap"><div class="gallery">
-<figure><button class="gallery-trigger" type="button" aria-label="Увеличить изображение до оптимизации"><img src="before.png" alt="Исходное изображение до оптимизации" loading="lazy" decoding="async"></button><figcaption>До оптимизации</figcaption></figure>
-<figure><button class="gallery-trigger" type="button" aria-label="Увеличить изображение после оптимизации"><img src="after.png" alt="Исходное изображение после оптимизации" loading="lazy" decoding="async"></button><figcaption>После оптимизации</figcaption></figure>
+<section class="section"><div class="wrap"><div class="compare-panel">
+<div class="compare-slider" data-compare-slider style="--compare-position:50%">
+  <div class="compare-layer compare-before"><img src="before.png" alt="До оптимизации" loading="lazy" decoding="async"></div>
+  <div class="compare-layer compare-after"><img src="after.png" alt="После оптимизации" loading="lazy" decoding="async"></div>
+  <span class="compare-label before">До оптимизации</span>
+  <span class="compare-label after">После оптимизации</span>
+  <span class="compare-divider" aria-hidden="true"></span>
+  <input class="compare-range" data-compare-range type="range" min="0" max="100" value="50" aria-label="Ползунок сравнения изображений">
+</div>
+<div class="compare-actions">
+  <button class="btn btn-quiet" type="button" data-viewer-src="before.png" data-viewer-alt="До оптимизации">До оптимизации ↗</button>
+  <button class="btn btn-quiet" type="button" data-viewer-src="after.png" data-viewer-alt="После оптимизации">После оптимизации ↗</button>
+</div>
 </div><div class="note" style="margin-top:18px">К этим изображениям не приложены подробные условия и методика измерений. Поэтому они не являются самостоятельным доказательством прироста производительности.</div></div></section>
 <section class="section soft"><div class="wrap"><div class="section-head"><div class="eyebrow">Методика</div><h2>Что имеет смысл измерять</h2><p>Одного среднего FPS недостаточно, чтобы оценить плавность игры и стабильность системы.</p></div><div class="grid-3">
 <article class="card"><span class="icon-box">⌁</span><h3>FPS и 1% Low</h3><p>Средняя частота кадров и редкие просадки производительности.</p></article>
@@ -37,4 +48,4 @@
 <img class="image-viewer-image" alt="">
 </dialog>
 <footer class="footer"><div class="wrap footer-inner"><strong>DenofyOptimizer</strong><span data-shared="footer">DenofyOptimizer · Материалы и инструменты для Windows</span><div class="footer-links"><a href="https://github.com/denofy76/DenofyOptimizer" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://t.me/denofyoptimizer" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="#main" data-shared="top">Наверх ↑</a></div></div></footer>
-<script src="script.js?v=20261227-2" defer></script><script src="testing.js?v=1" defer></script><script src="snake.js?v=2" defer></script></body></html>
+<script src="script.js?v=20261227-effects1" defer></script><script src="testing.js?v=2" defer></script><script src="site-effects.js?v=1" defer></script><script src="snake.js?v=2" defer></script></body></html>
