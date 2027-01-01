@@ -10,11 +10,11 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Тестирование | DenofyOptimizer">
 <meta property="og:description" content="Материалы сравнения до и после настройки и принципы тестирования производительности ПК.">
 <link rel="canonical" href="https://denofy76.github.io/DenofyOptimizer/testing.html">
-<link rel="icon" href="logo3.ico" type="image/x-icon"><link rel="stylesheet" href="styles.css?v=audit1">
+<link rel="icon" href="logo-96.png" type="image/png" sizes="96x96"><link rel="stylesheet" href="styles.css?v=audit1">
 <title>Тестирование | DenofyOptimizer</title><link rel="stylesheet" href="snake.css?v=audit1"></head><body data-page="testing">
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="header"><div class="wrap header-inner">
-<a class="brand" href="index.html"><img src="logo3.ico" width="42" height="42" alt=""><span class="brand-text"><strong>DenofyOptimizer</strong><small data-shared="tag">Инструменты для Windows</small></span></a>
+<a class="brand" href="index.html"><img src="logo3.ico" srcset="logo-96.png 1x" width="42" height="42" alt=""><span class="brand-text"><strong>DenofyOptimizer</strong><small data-shared="tag">Инструменты для Windows</small></span></a>
 <nav class="nav" id="site-nav" aria-label="Основная навигация"><a href="index.html" data-shared="home">Главная</a>
 <a href="downloads.html" data-shared="downloads">Загрузки</a>
 <a href="software.html" data-shared="software">Программа</a>
@@ -29,17 +29,20 @@
 <main id="main" tabindex="-1">
 <section class="wrap page-hero"><div class="eyebrow">Проверка результата</div><h1>Тестирование</h1><p>Производительность зависит от конфигурации ПК, версии Windows, драйверов и условий теста. Для объективного сравнения нужны одинаковые условия и повторяемая методика.</p></section>
 <section class="section"><div class="wrap"><div class="compare-panel">
-<div class="compare-slider" data-compare-slider style="--compare-position:50%">
-  <div class="compare-layer compare-before"><img src="before.png" alt="До оптимизации" loading="lazy" decoding="async"></div>
-  <div class="compare-layer compare-after"><img src="after.png" alt="После оптимизации" loading="lazy" decoding="async"></div>
-  <span class="compare-label before">До оптимизации</span>
-  <span class="compare-label after">После оптимизации</span>
-  <span class="compare-divider" aria-hidden="true"></span>
-  <input class="compare-range" data-compare-range type="range" min="0" max="100" value="50" aria-label="Ползунок сравнения изображений">
+<div class="compare-labels" aria-hidden="true">
+  <span>До оптимизации</span>
+  <span>После оптимизации</span>
 </div>
+<div class="compare-slider" data-compare-slider>
+  <div class="compare-layer compare-before"><img src="before-1200.webp" srcset="before-768.webp 768w, before-1200.webp 1200w" sizes="(max-width: 560px) calc(100vw - 30px), (max-width: 1104px) calc(100vw - 44px), 1060px" width="4260" height="2676" alt="До оптимизации" decoding="async" fetchpriority="high"></div>
+  <div class="compare-layer compare-after"><img src="after-1200.webp" srcset="after-768.webp 768w, after-1200.webp 1200w" sizes="(max-width: 560px) calc(100vw - 30px), (max-width: 1104px) calc(100vw - 44px), 1060px" width="4476" height="2644" alt="После оптимизации" decoding="async" fetchpriority="high"></div>
+  <span class="compare-divider" aria-hidden="true"></span>
+  <input class="compare-range" data-compare-range aria-describedby="compare-hint" type="range" min="0" max="100" value="50" aria-label="Ползунок сравнения изображений">
+</div>
+<p class="compare-hint" id="compare-hint">Перетащи разделитель или используй клавиши ← и →.</p>
 <div class="compare-actions">
-  <button class="btn btn-quiet" type="button" data-viewer-src="before.png" data-viewer-alt="До оптимизации">До оптимизации ↗</button>
-  <button class="btn btn-quiet" type="button" data-viewer-src="after.png" data-viewer-alt="После оптимизации">После оптимизации ↗</button>
+  <a class="btn btn-quiet" aria-haspopup="dialog" href="before.png" data-viewer-alt="До оптимизации">До оптимизации ↗</a>
+  <a class="btn btn-quiet" aria-haspopup="dialog" href="after.png" data-viewer-alt="После оптимизации">После оптимизации ↗</a>
 </div>
 </div><div class="note" style="margin-top:18px">К этим изображениям не приложены подробные условия и методика измерений. Поэтому они не являются самостоятельным доказательством прироста производительности.</div></div></section>
 <section class="section soft"><div class="wrap"><div class="section-head"><div class="eyebrow">Методика</div><h2>Что имеет смысл измерять</h2><p>Одного среднего FPS недостаточно, чтобы оценить плавность игры и стабильность системы.</p></div><div class="grid-3">
@@ -48,8 +51,15 @@
 <article class="card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM8 21h8m-4-4v4M7 8h3m4 0h3m-10 5h10"/></svg></span><h3>Условия теста</h3><p>Одинаковые железо, драйверы, настройки и сценарии тестирования.</p></article>
 </div></div></section></main>
 <dialog class="image-viewer" id="image-viewer" aria-label="Просмотр изображения">
+<div class="viewer-toolbar">
+<strong class="viewer-title"></strong>
+<button class="viewer-zoom btn btn-quiet" type="button" aria-pressed="false" aria-label="Исходный размер">1:1</button>
 <button class="image-viewer-close" type="button" aria-label="Закрыть просмотр"><svg aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
-<img class="image-viewer-image" alt="">
+</div>
+<div class="viewer-scroll" tabindex="0">
+  <span role="status" class="viewer-status"></span>
+  <img class="image-viewer-image" alt="">
+</div>
 </dialog>
 <footer class="footer"><div class="wrap footer-inner"><strong>DenofyOptimizer</strong><span data-shared="footer">DenofyOptimizer · Материалы и инструменты для Windows</span><div class="footer-links"><a href="https://github.com/denofy76/DenofyOptimizer" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://t.me/denofyoptimizer" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="#main" data-shared="top">Наверх ↑</a></div></div></footer>
 <script src="script.js?v=audit1" defer></script><script src="testing.js?v=audit1" defer></script><script src="site-effects.js?v=audit1" defer></script><script src="snake.js?v=audit1" defer></script></body></html>

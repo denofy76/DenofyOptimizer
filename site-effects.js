@@ -29,15 +29,3 @@
     document.documentElement.classList.remove("motion-ready");
   }, {once: true});
 })();
-(()=>{
-const slider=document.querySelector("[data-compare-slider]");
-const range=slider && slider.querySelector("[data-compare-range]");
-if(slider && range){
-  const update=()=>{
-    slider.style.setProperty("--compare-position",range.value+"%");
-    range.setAttribute("aria-valuetext",range.value+"% изображения после оптимизации");
-  };
-  range.addEventListener("input",update,{passive:true});
-  update();
-}
-})();
