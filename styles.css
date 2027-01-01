@@ -256,7 +256,6 @@ html[lang=uk] body:not([data-page=testing]) h1{font-size:clamp(26px,7.8vw,56px)}
   @keyframes scroll-progress{to{transform:scaleX(1)}}
 }
 
-@view-transition{navigation:auto}
 ::view-transition-old(root){animation:page-out 160ms ease both}
 ::view-transition-new(root){animation:page-in 300ms cubic-bezier(.2,.75,.25,1) both}
 @keyframes page-out{to{opacity:.72}}

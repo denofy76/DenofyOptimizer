@@ -275,6 +275,13 @@ def run(pw, engine, base, args):
     page = browser.new_page(reduced_motion="reduce", has_touch=True, accept_downloads=False)
     page.set_default_timeout(12000)
     errors = []
+    page.add_init_script("""
+        addEventListener("pagereveal", event => {
+          if (event.viewTransition && matchMedia("(prefers-reduced-motion: reduce)").matches)
+            console.error("Page transition started with reduced motion enabled");
+        });
+    """)
+    page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("response", lambda r: errors.append((r.status, r.url)) if r.status >= 400 else None)
     if args.scope != "interactions":
