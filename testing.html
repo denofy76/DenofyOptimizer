@@ -1,13 +1,17 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="view-transition" content="same-origin">
+<meta property="og:site_name" content="DenofyOptimizer">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://denofy76.github.io/DenofyOptimizer/testing.html">
+<meta property="og:image" content="https://denofy76.github.io/DenofyOptimizer/logo.png">
+<meta property="og:image:alt" content="DenofyOptimizer">
 <meta name="theme-color" content="#0b100e"><meta name="description" content="Материалы сравнения до и после настройки и принципы тестирования производительности ПК.">
 <meta property="og:type" content="website"><meta property="og:title" content="Тестирование | DenofyOptimizer">
 <meta property="og:description" content="Материалы сравнения до и после настройки и принципы тестирования производительности ПК.">
 <link rel="canonical" href="https://denofy76.github.io/DenofyOptimizer/testing.html">
-<link rel="icon" href="logo3.ico" type="image/x-icon"><link rel="stylesheet" href="styles.css?v=20261227-effects1">
-<title>Тестирование | DenofyOptimizer</title><link rel="stylesheet" href="snake.css?v=1"></head><body data-page="testing">
+<link rel="icon" href="logo3.ico" type="image/x-icon"><link rel="stylesheet" href="styles.css?v=audit1">
+<title>Тестирование | DenofyOptimizer</title><link rel="stylesheet" href="snake.css?v=audit1"></head><body data-page="testing">
 <a class="skip" href="#main">Перейти к содержимому</a>
 <header class="header"><div class="wrap header-inner">
 <a class="brand" href="index.html"><img src="logo3.ico" width="42" height="42" alt=""><span class="brand-text"><strong>DenofyOptimizer</strong><small data-shared="tag">Инструменты для Windows</small></span></a>
@@ -18,11 +22,11 @@
 <a href="docs.html" data-shared="docs">Документация</a>
 <a href="extensions.html" data-shared="extensions">Расширения</a>
 <a href="about.html" data-shared="about">Об авторе</a></nav>
-<div class="header-actions"><div class="langs" aria-label="Language">
-<button class="lang" data-lang="ru" aria-pressed="true">RU</button><button class="lang" data-lang="en" aria-pressed="false">EN</button><button class="lang" data-lang="uk" aria-pressed="false">UA</button></div>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Открыть меню" aria-controls="site-nav" ><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="header-actions"><div class="langs" role="group" aria-label="Язык">
+<button class="lang" data-lang="ru" lang="ru" aria-label="Русский" aria-pressed="true">RU</button><button class="lang" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button><button class="lang" data-lang="uk" lang="uk" aria-label="Українська" aria-pressed="false">UA</button></div>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-label="Открыть меню" aria-controls="site-nav"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></div></header>
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="wrap page-hero"><div class="eyebrow">Проверка результата</div><h1>Тестирование</h1><p>Производительность зависит от конфигурации ПК, версии Windows, драйверов и условий теста. Для объективного сравнения нужны одинаковые условия и повторяемая методика.</p></section>
 <section class="section"><div class="wrap"><div class="compare-panel">
 <div class="compare-slider" data-compare-slider style="--compare-position:50%">
@@ -39,13 +43,13 @@
 </div>
 </div><div class="note" style="margin-top:18px">К этим изображениям не приложены подробные условия и методика измерений. Поэтому они не являются самостоятельным доказательством прироста производительности.</div></div></section>
 <section class="section soft"><div class="wrap"><div class="section-head"><div class="eyebrow">Методика</div><h2>Что имеет смысл измерять</h2><p>Одного среднего FPS недостаточно, чтобы оценить плавность игры и стабильность системы.</p></div><div class="grid-3">
-<article class="card"><span class="icon-box">⌁</span><h3>FPS и 1% Low</h3><p>Средняя частота кадров и редкие просадки производительности.</p></article>
-<article class="card"><span class="icon-box">∿</span><h3>Frametime</h3><p>Время формирования кадра и равномерность его вывода.</p></article>
-<article class="card"><span class="icon-box">⌘</span><h3>Условия теста</h3><p>Одинаковые железо, драйверы, настройки и сценарии тестирования.</p></article>
+<article class="card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M4 14l5-5 4 3 7-8m-5 0h5v5"/></svg></span><h3>FPS и 1% Low</h3><p>Средняя частота кадров и редкие просадки производительности.</p></article>
+<article class="card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg></span><h3>Frametime</h3><p>Время формирования кадра и равномерность его вывода.</p></article>
+<article class="card"><span class="icon-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3zM8 21h8m-4-4v4M7 8h3m4 0h3m-10 5h10"/></svg></span><h3>Условия теста</h3><p>Одинаковые железо, драйверы, настройки и сценарии тестирования.</p></article>
 </div></div></section></main>
 <dialog class="image-viewer" id="image-viewer" aria-label="Просмотр изображения">
-<button class="image-viewer-close" type="button" aria-label="Закрыть просмотр"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+<button class="image-viewer-close" type="button" aria-label="Закрыть просмотр"><svg aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M6 6L18 18M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
 <img class="image-viewer-image" alt="">
 </dialog>
 <footer class="footer"><div class="wrap footer-inner"><strong>DenofyOptimizer</strong><span data-shared="footer">DenofyOptimizer · Материалы и инструменты для Windows</span><div class="footer-links"><a href="https://github.com/denofy76/DenofyOptimizer" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://t.me/denofyoptimizer" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="#main" data-shared="top">Наверх ↑</a></div></div></footer>
-<script src="script.js?v=20261227-effects1" defer></script><script src="testing.js?v=2" defer></script><script src="site-effects.js?v=1" defer></script><script src="snake.js?v=2" defer></script></body></html>
+<script src="script.js?v=audit1" defer></script><script src="testing.js?v=audit1" defer></script><script src="site-effects.js?v=audit1" defer></script><script src="snake.js?v=audit1" defer></script></body></html>
